@@ -1,148 +1,152 @@
 {
-  "updated_at": "2026-11-28T01:15:30.780Z",
-  "active_promo": "Thunderstruck (Black Friday)",
-  "daily_trend_summary": "Pánico masivo de ventas e inyección de sobres relámpago tras el contenido de las 19:00 CET de Black Friday en FC 27; rebote brutal en cartas meta de primer nivel y Héroes/Iconos clave.",
+  "updated_at": "2026-11-28T23:31:08.212Z",
+  "active_promo": "Thunderstruck (Black Friday FC 27)",
+  "daily_trend_summary": "El mercado sufre un 'panic selling' masivo tras las rondas de relámpago de Black Friday a las 19:00 CET, abriendo ventanas de compra históricas en cartas vivas y rebotistas de élite.",
   "source": "FUTBIN & FUT.GG Daily Meta Scout — FC 27 Market",
   "items": [
     {
-      "id": "yaya-toure-icon-88",
+      "id": "kylian-mbappe-thunderstruck",
+      "name": "Kylian Mbappé",
+      "rating": 92,
+      "position": "ST",
+      "category": "promo",
+      "version": "Thunderstruck",
+      "certainty": "green",
+      "certainty_label": "🟢 HYPE / PROMO ACTIVA",
+      "current_price": 3450000,
+      "buy_support": 3140000,
+      "sell_target": 3850000,
+      "best_buy_days": [
+        5,
+        6
+      ],
+      "best_sell_days": [
+        3,
+        4
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=Kylian+Mbappe",
+      "futgg_url": "https://www.fut.gg/27/players/?search=Kylian+Mbappe",
+      "strategy_note": "Carta dinámica con mejoras según victorias del Real Madrid. Absorbiendo ventas de pánico de sobres relámpago; rebotará con fuerza previo a la jornada de Champions."
+    },
+    {
+      "id": "jude-bellingham-thunderstruck",
+      "name": "Jude Bellingham",
+      "rating": 91,
+      "position": "CAM",
+      "category": "promo",
+      "version": "Thunderstruck",
+      "certainty": "green",
+      "certainty_label": "🟢 HYPE / PROMO ACTIVA",
+      "current_price": 1280000,
+      "buy_support": 1160000,
+      "sell_target": 1440000,
+      "best_buy_days": [
+        5,
+        6
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=Jude+Bellingham",
+      "futgg_url": "https://www.fut.gg/27/players/?search=Jude+Bellingham",
+      "strategy_note": "PlayStyle+ clave en el centro del campo de FC 27. Gran inyección de oferta durante las 19:00 CET que se limpiará para la Weekend League."
+    },
+    {
+      "id": "william-saliba-thunderstruck",
+      "name": "William Saliba",
+      "rating": 88,
+      "position": "CB",
+      "category": "promo",
+      "version": "Thunderstruck",
+      "certainty": "blue",
+      "certainty_label": "🔵 VOLATILIDAD ALTA",
+      "current_price": 615000,
+      "buy_support": 560000,
+      "sell_target": 690000,
+      "best_buy_days": [
+        5,
+        6
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=William+Saliba",
+      "futgg_url": "https://www.fut.gg/27/players/?search=William+Saliba",
+      "strategy_note": "El central de la Premier más demandado para el meta defensivo actual. Sniping agresivo en el suelo de 560k para vender en rebote nocturno."
+    },
+    {
+      "id": "yaya-toure-icon",
       "name": "Yaya Touré",
       "rating": 88,
       "position": "CM",
       "category": "hero",
       "version": "FUT Icon",
       "certainty": "green",
-      "certainty_label": "🟢 TOP META REBOUND",
-      "current_price": 1420000,
-      "buy_support": 1290000,
-      "sell_target": 1580000,
+      "certainty_label": "🟢 META ICON ABSOLUTO",
+      "current_price": 1490000,
+      "buy_support": 1350000,
+      "sell_target": 1660000,
       "best_buy_days": [
-        5
+        0,
+        1
       ],
       "best_sell_days": [
-        6,
-        0
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=yaya+toure",
-      "futgg_url": "https://www.fut.gg/27/players/?search=yaya+toure",
-      "strategy_note": "Su ascenso oficial a Icono en FC 27 con química universal lo hace el centrocampista box-to-box definitivo. Absorbió el pánico inicial de las rondas de sobres de 100k y tiene un rebote garantizado para Weekend League."
-    },
-    {
-      "id": "lucio-icon-88",
-      "name": "Lúcio",
-      "rating": 88,
-      "position": "CB",
-      "category": "hero",
-      "version": "FUT Icon",
-      "certainty": "green",
-      "certainty_label": "🟢 ICON REBOUND",
-      "current_price": 1150000,
-      "buy_support": 1045000,
-      "sell_target": 1280000,
-      "best_buy_days": [
+        4,
         5
       ],
-      "best_sell_days": [
-        6,
-        0
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=lucio",
-      "futgg_url": "https://www.fut.gg/27/players/?search=lucio",
-      "strategy_note": "El central Icono más dominante del meta en FC 27. Salió en masa durante los lightning rounds de las 19:00 provocando una bajada artificial; sniping ideal en soporte antes de la subida del sábado."
+      "futbin_url": "https://www.futbin.com/27/players?search=Yaya+Toure",
+      "futgg_url": "https://www.fut.gg/27/players/?search=Yaya+Toure",
+      "strategy_note": "Su condición de Icono oficial en FC 27 le otorga química perfecta multi-liga. Su precio tocó fondo por la salida de Thunderstruck y ya muestra divergencia alcista en FUTBIN."
     },
     {
-      "id": "david-ginola-hero-89",
+      "id": "david-ginola-hero",
       "name": "David Ginola",
       "rating": 89,
       "position": "LM",
       "category": "hero",
       "version": "FUT Hero",
-      "certainty": "blue",
-      "certainty_label": "🔵 META STAPLE",
-      "current_price": 1850000,
-      "buy_support": 1690000,
-      "sell_target": 2050000,
+      "certainty": "green",
+      "certainty_label": "🟢 META REBOTE SEGURO",
+      "current_price": 1780000,
+      "buy_support": 1620000,
+      "sell_target": 1980000,
       "best_buy_days": [
+        0,
+        1
+      ],
+      "best_sell_days": [
+        4,
         5
       ],
-      "best_sell_days": [
-        6,
-        0
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=ginola",
-      "futgg_url": "https://www.fut.gg/27/players/?search=ginola",
-      "strategy_note": "5 estrellas de filigranas y pierna mala indispensables en la ofensiva pro de FC 27. Su ratio de recuperación post-packs en Black Friday es de las más rápidas del mercado."
+      "futbin_url": "https://www.futbin.com/27/players?search=David+Ginola",
+      "futgg_url": "https://www.fut.gg/27/players/?search=David+Ginola",
+      "strategy_note": "Referente de 5 estrellas en filigranas y pierna mala. La oferta en sobres disminuye drásticamente fuera de eventos de Héroes y siempre recupera su valor los fines de semana."
     },
     {
-      "id": "vinicius-jr-thunderstruck-91",
-      "name": "Vinícius Jr.",
-      "rating": 91,
-      "position": "LW",
-      "category": "promo",
-      "version": "Thunderstruck",
-      "certainty": "green",
-      "certainty_label": "🟢 HYPO / PROMO ACTIVA",
-      "current_price": 2450000,
-      "buy_support": 2220000,
-      "sell_target": 2740000,
-      "best_buy_days": [
-        5,
-        6
-      ],
-      "best_sell_days": [
-        0,
-        1
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=vinicius+jr",
-      "futgg_url": "https://www.fut.gg/27/players/?search=vinicius+jr",
-      "strategy_note": "Carta insignia del equipo Thunderstruck lanzado hoy con mejoras dinámicas por victorias reales en LaLiga. Altísima demanda competitiva por el PlayStyle+ de Regate Veloz en FC 27."
-    },
-    {
-      "id": "jude-bellingham-thunderstruck-90",
-      "name": "Jude Bellingham",
-      "rating": 90,
-      "position": "CAM",
-      "category": "promo",
-      "version": "Thunderstruck",
-      "certainty": "green",
-      "certainty_label": "🟢 HYPO / PROMO ACTIVA",
-      "current_price": 1380000,
-      "buy_support": 1250000,
-      "sell_target": 1540000,
-      "best_buy_days": [
-        5,
-        6
-      ],
-      "best_sell_days": [
-        0,
-        1
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=bellingham",
-      "futgg_url": "https://www.fut.gg/27/players/?search=bellingham",
-      "strategy_note": "Objeto central del hype de las 19:00 CET. La carta cuenta con links perfectos de Real Madrid e Inglaterra; buscar compras de pánico en rondas horarias para flipear en la noche."
-    },
-    {
-      "id": "eden-hazard-hero-88",
-      "name": "Eden Hazard",
+      "id": "lucio-icon",
+      "name": "Lúcio",
       "rating": 88,
-      "position": "LW",
+      "position": "CB",
       "category": "hero",
-      "version": "FUT Hero",
+      "version": "FUT Icon",
       "certainty": "yellow",
-      "certainty_label": "🟡 ALTA VOLATILIDAD",
-      "current_price": 520000,
-      "buy_support": 470000,
-      "sell_target": 585000,
+      "certainty_label": "🟡 CORRECCIÓN / OPORTUNIDAD",
+      "current_price": 1150000,
+      "buy_support": 1040000,
+      "sell_target": 1280000,
       "best_buy_days": [
-        5
+        0,
+        1
       ],
       "best_sell_days": [
-        6,
-        0
+        4,
+        5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=hazard",
-      "futgg_url": "https://www.fut.gg/27/players/?search=hazard",
-      "strategy_note": "Uno de los Héroes favoritos de la comunidad en FC 27 gracias a sus animaciones únicas de regate. Sufrió 'undercutting' excesivo a las 19:30 CET, representando una ventana de entrada con gran margen de rebote."
+      "futbin_url": "https://www.futbin.com/27/players?search=Lucio",
+      "futgg_url": "https://www.fut.gg/27/players/?search=Lucio",
+      "strategy_note": "Ascendido a Icono en FC 27, domina la zaga por Animaciones Exclusivas. Ha bajado un 12% por la salida de Saliba Thunderstruck, ideal para compras en pánico post-19:00."
     },
     {
       "id": "mbappe-91",
