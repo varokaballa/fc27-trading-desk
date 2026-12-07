@@ -1,21 +1,93 @@
 {
-  "updated_at": "2026-12-05T23:56:09.934Z",
-  "active_promo": "Team of the Group Stage (TOTGS)",
-  "daily_trend_summary": "Mercado altamente volátil tras el lanzamiento del equipo TOTGS de la Champions League a las 19:00 CET; alta liquidación de cartas oro raras para fondear sobres y rebotes inmediatos en Héroes e Iconos meta tier 1.",
+  "updated_at": "2026-12-07T00:00:49.319Z",
+  "active_promo": "Centurions",
+  "daily_trend_summary": "Tras el contenido de las 19:00 CET, el mercado muestra fuerte inyección de liquidez hacia cartas Centurions de primer nivel y un rebote sólido en Héroes e Iconos Meta ante la apertura masiva de sobres de fin de semana.",
   "source": "FUTBIN & FUT.GG Daily Meta Scout — FC 27 Market",
   "items": [
+    {
+      "id": "vinicius-jr-centurions",
+      "name": "Vinícius Jr.",
+      "rating": 91,
+      "position": "LW",
+      "category": "promo",
+      "version": "Centurions",
+      "certainty": "green",
+      "certainty_label": "🟢 TOP TIER / ALTA DEMANDA",
+      "current_price": 1450000,
+      "buy_support": 1320000,
+      "sell_target": 1620000,
+      "best_buy_days": [
+        0,
+        1
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=vinicius+jr",
+      "futgg_url": "https://www.fut.gg/27/players/?search=vinicius+jr",
+      "strategy_note": "Carta insignia del equipo Centurions. Fluctúa agresivamente durante rondas relámpago de las 19:00; comprar en pánicos de listado rápido y vender en la previa de Champions."
+    },
+    {
+      "id": "jude-bellingham-centurions",
+      "name": "Jude Bellingham",
+      "rating": 90,
+      "position": "CM",
+      "category": "promo",
+      "version": "Centurions",
+      "certainty": "green",
+      "certainty_label": "🟢 META BOX-TO-BOX",
+      "current_price": 980000,
+      "buy_support": 890000,
+      "sell_target": 1110000,
+      "best_buy_days": [
+        0,
+        1
+      ],
+      "best_sell_days": [
+        3,
+        4
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=jude+bellingham",
+      "futgg_url": "https://www.fut.gg/27/players/?search=jude+bellingham",
+      "strategy_note": "El mediocampista todoterreno más codiciado de FC 27. Absorbe oferta constante gracias a su doble PlayStyle+ y enlaces premium con LaLiga."
+    },
+    {
+      "id": "rafael-leao-centurions",
+      "name": "Rafael Leão",
+      "rating": 88,
+      "position": "LM",
+      "category": "promo",
+      "version": "Centurions",
+      "certainty": "yellow",
+      "certainty_label": "🟡 VOLATILIDAD ALTA",
+      "current_price": 520000,
+      "buy_support": 475000,
+      "sell_target": 590000,
+      "best_buy_days": [
+        1,
+        2
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=rafael+leao",
+      "futgg_url": "https://www.fut.gg/27/players/?search=rafael+leao",
+      "strategy_note": "Su cambio a doble perfil extremo/delantero genera picos de demanda en fines de semana competitivos. Comprar en ventas de pánico tras recompensas de Squad Battles."
+    },
     {
       "id": "yaya-toure-base-icon",
       "name": "Yaya Touré",
       "rating": 88,
       "position": "CM",
       "category": "hero",
-      "version": "Base Icon",
+      "version": "FUT Icon",
       "certainty": "green",
-      "certainty_label": "🟢 META ICONO ABSOLUTO",
+      "certainty_label": "🟢 ICONO ÉLITE / REFUGIO",
       "current_price": 1850000,
-      "buy_support": 1680000,
-      "sell_target": 2050000,
+      "buy_support": 1690000,
+      "sell_target": 2080000,
       "best_buy_days": [
         0,
         1
@@ -26,7 +98,7 @@
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=yaya+toure",
       "futgg_url": "https://www.fut.gg/27/players/?search=yaya+toure",
-      "strategy_note": "Consolidado como Icono en FC 27 con químicas universales y stats de box-to-box dominantes. La apertura de packs de promo de las 19:00 provocó pánico puntual; comprar en subastas nocturnas para vender en el pico del fin de semana de Champions."
+      "strategy_note": "Consolidado como Icono oficial en FC 27. Su química universal y presencia física lo convierten en el activo más seguro contra la inflación de monedas."
     },
     {
       "id": "david-ginola-hero",
@@ -35,13 +107,13 @@
       "position": "LM",
       "category": "hero",
       "version": "FUT Hero",
-      "certainty": "green",
-      "certainty_label": "🟢 TOP TIER HERO",
-      "current_price": 1420000,
-      "buy_support": 1290000,
-      "sell_target": 1580000,
+      "certainty": "blue",
+      "certainty_label": "🔵 META INDISCUTIBLE",
+      "current_price": 1220000,
+      "buy_support": 1110000,
+      "sell_target": 1370000,
       "best_buy_days": [
-        1,
+        0,
         2
       ],
       "best_sell_days": [
@@ -50,7 +122,7 @@
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=david+ginola",
       "futgg_url": "https://www.fut.gg/27/players/?search=david+ginola",
-      "strategy_note": "El doble 5 estrellas y la nueva animación de control técnico en FC 27 lo mantienen intocable en el meta. Comprar en ventas por pánico dominical y soltar en la jornada competitiva."
+      "strategy_note": "Las 5 estrellas de pierna mala y filigranas mantienen un suelo de precio impenetrable. Tradear con estilo cazador durante las bajadas nocturnas."
     },
     {
       "id": "eden-hazard-hero",
@@ -59,14 +131,14 @@
       "position": "LW",
       "category": "hero",
       "version": "FUT Hero",
-      "certainty": "blue",
-      "certainty_label": "🔵 ALTA LIQUIDEZ HERO",
-      "current_price": 520000,
-      "buy_support": 472000,
-      "sell_target": 580000,
+      "certainty": "green",
+      "certainty_label": "🟢 HYPE POPULAR / FLIPPING",
+      "current_price": 640000,
+      "buy_support": 580000,
+      "sell_target": 720000,
       "best_buy_days": [
-        0,
-        1
+        1,
+        2
       ],
       "best_sell_days": [
         3,
@@ -74,79 +146,7 @@
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=eden+hazard",
       "futgg_url": "https://www.fut.gg/27/players/?search=eden+hazard",
-      "strategy_note": "Pieza clave para links de Premier League y LaLiga. Muestra una fluctuación estable de 50k-60k entre lunes y jueves; ideal para flips de bajo riesgo."
-    },
-    {
-      "id": "kylian-mbappe-totgs",
-      "name": "Kylian Mbappé",
-      "rating": 92,
-      "position": "ST",
-      "category": "promo",
-      "version": "TOTGS",
-      "certainty": "green",
-      "certainty_label": "🟢 HYPE MÁXIMO PROMO",
-      "current_price": 3850000,
-      "buy_support": 3500000,
-      "sell_target": 4250000,
-      "best_buy_days": [
-        0,
-        1
-      ],
-      "best_sell_days": [
-        4,
-        5
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=kylian+mbappe",
-      "futgg_url": "https://www.fut.gg/27/players/?search=kylian+mbappe",
-      "strategy_note": "Headliner oficial del equipo TOTGS de FC 27. El pico de aperturas de fin de semana tocará suelo entre domingo noche y lunes madrugada antes de extinguirse de oferta en sobres."
-    },
-    {
-      "id": "jude-bellingham-totgs",
-      "name": "Jude Bellingham",
-      "rating": 91,
-      "position": "CM",
-      "category": "promo",
-      "version": "TOTGS",
-      "certainty": "green",
-      "certainty_label": "🟢 PROMO META CM",
-      "current_price": 1150000,
-      "buy_support": 1040000,
-      "sell_target": 1280000,
-      "best_buy_days": [
-        1,
-        2
-      ],
-      "best_sell_days": [
-        4,
-        5
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=jude+bellingham",
-      "futgg_url": "https://www.fut.gg/27/players/?search=jude+bellingham",
-      "strategy_note": "Mejora sustancial en ritmo y PlayStyle+ defensivo respecto a su carta base. Snipers buscando duplicados en recompensas crearán entradas por debajo de 1.05M ideales para rentabilizar el viernes."
-    },
-    {
-      "id": "jamal-musiala-totgs",
-      "name": "Jamal Musiala",
-      "rating": 89,
-      "position": "CAM",
-      "category": "promo",
-      "version": "TOTGS",
-      "certainty": "yellow",
-      "certainty_label": "🟡 FLIP RÁPIDO VOLÁTIL",
-      "current_price": 430000,
-      "buy_support": 390000,
-      "sell_target": 485000,
-      "best_buy_days": [
-        0,
-        1
-      ],
-      "best_sell_days": [
-        3,
-        4
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=jamal+musiala",
-      "futgg_url": "https://www.fut.gg/27/players/?search=jamal+musiala",
-      "strategy_note": "Demanda impulsada por su regate 5 estrellas en FC 27. Oferta saturada temporalmente por sobres garantizados; esperar la absorción del domingo por la noche para vender durante la previa de la Weekend League."
+      "strategy_note": "Favorito de la comunidad en FC 27 por sus animaciones de regate únicas y enlaces con Premier League y LaLiga. Ideal para sniping y reventa en el rebote de jueves."
     },
     {
       "id": "mbappe-91",
