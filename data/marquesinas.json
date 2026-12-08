@@ -1,94 +1,94 @@
 {
-  "week": "2026-W47",
-  "generatedAt": "2026-11-17T12:00:00.000Z",
+  "week": "2026-W50",
+  "generatedAt": "2026-12-08T12:08:37.920Z",
   "is_international_break": false,
-  "international_break_notice": "La ventana FIFA concluye el 17 de noviembre de 2026. El fin de semana del 20-22 de noviembre marca el regreso oficial de las competiciones domésticas de clubes, por lo que el SBC de Marquesinas vuelve a requerir jugadores de clubes de las principales ligas.",
+  "international_break_notice": "Semana regular de clubes previa al parón navideño. La ventana internacional FIFA concluyó a mediados de noviembre, por lo que el SBC se centrará en choques clave de ligas domésticas europeas.",
   "predictions": [
     {
       "league": "Serie A Enilive",
-      "home": "AC Milan",
-      "away": "Inter de Milán",
+      "home": "Juventus",
+      "away": "AS Roma",
       "certainty": "green",
       "certainty_label": "🟢 CLÁSICO FIJO",
       "gold_buy": 650,
-      "gold_sell": 2200,
+      "gold_sell": 2400,
       "silver_buy": 400,
-      "silver_sell": 1500,
+      "silver_sell": 1600,
       "breakeven_gold": 685,
-      "roi_gold_pct": 222,
-      "strategy": "Comprar jugadores oro comunes de Milán o Inter a descarte (600-650). Requisito habitual: mínimo 1-2 jugadores del derbi con media general de plantilla 75-77."
+      "roi_gold_pct": 250,
+      "strategy": "Comprar jugadores oro comunes italianos y de ambos clubes a descarte (650 monedas). Cobertura ideal con laterales y extremos."
     },
     {
       "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Tottenham Hotspur",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "certainty": "blue",
+      "certainty_label": "🔵 MUY PROBABLE",
+      "gold_buy": 650,
+      "gold_sell": 2200,
+      "silver_buy": 450,
+      "silver_sell": 1500,
+      "breakeven_gold": 685,
+      "roi_gold_pct": 221,
+      "strategy": "Invertir en oros comunes de nacionalidades populares (Inglaterra, España, Portugal) dentro de la Premier League a precio de descarte para evitar riesgo."
+    },
+    {
+      "league": "LALIGA EA SPORTS",
+      "home": "Atlético de Madrid",
+      "away": "Sevilla FC",
       "certainty": "blue",
       "certainty_label": "🔵 MUY PROBABLE",
       "gold_buy": 650,
       "gold_sell": 2100,
-      "silver_buy": 450,
+      "silver_buy": 400,
       "silver_sell": 1400,
       "breakeven_gold": 685,
       "roi_gold_pct": 207,
-      "strategy": "Invertir en oros comunes ingleses o de la Premier League de ambos clubes a precio mínimo. Vender en el pico de hype entre las 19:15 y 20:30 CET del jueves."
-    },
-    {
-      "league": "LALIGA EA SPORTS",
-      "home": "Sevilla FC",
-      "away": "Real Betis",
-      "certainty": "blue",
-      "certainty_label": "🔵 MUY PROBABLE",
-      "gold_buy": 650,
-      "gold_sell": 1950,
-      "silver_buy": 350,
-      "silver_sell": 1300,
-      "breakeven_gold": 685,
-      "roi_gold_pct": 185,
-      "strategy": "El Gran Derbi suele exigir laterales o centrales españoles. Asegurar cartas oro comunes de LALIGA a precio de descarte absoluto (650) con riesgo cero."
-    },
-    {
-      "league": "Eredivisie",
-      "home": "Feyenoord",
-      "away": "Ajax",
-      "certainty": "yellow",
-      "certainty_label": "🟡 ESPECULATIVO",
-      "gold_buy": 600,
-      "gold_sell": 1800,
-      "silver_buy": 350,
-      "silver_sell": 1600,
-      "breakeven_gold": 632,
-      "roi_gold_pct": 185,
-      "strategy": "De Klassieker es la cuota tradicional de ligas secundarias. Priorizar platas comunes/únicos a descarte (300-400) y oros comunes holandeses de ambos equipos."
-    }
-  ],
-  "secondary_predictions": [
-    {
-      "league": "Ligue 1 McDonald's",
-      "home": "Olympique de Marseille",
-      "away": "Olympique Lyonnais",
-      "certainty": "yellow",
-      "certainty_label": "🟡 ALTERNATIVA / PLAN B",
-      "gold_buy": 650,
-      "gold_sell": 1900,
-      "silver_buy": 350,
-      "silver_sell": 1200,
-      "breakeven_gold": 685,
-      "roi_gold_pct": 178,
-      "strategy": "Cobertura en caso de que EA decida sustituir el derbi español por el 'Choc des Olympiques'. Comprar franceses oro común de la Ligue 1."
+      "strategy": "Comprar cartas oro comunes de Sevilla y Atlético a 650 monedas. Priorizar defensas centrales y mediocentros españoles."
     },
     {
       "league": "Liga Portugal Betclic",
       "home": "Sporting CP",
       "away": "SL Benfica",
       "certainty": "yellow",
+      "certainty_label": "🟡 ESPECULATIVO",
+      "gold_buy": 650,
+      "gold_sell": 2600,
+      "silver_buy": 350,
+      "silver_sell": 1900,
+      "breakeven_gold": 685,
+      "roi_gold_pct": 280,
+      "strategy": "Slot clásico de liga secundaria/derbi caliente (Dérbi de Lisboa). Acumular platas y oros portugueses de ambos equipos a precio mínimo."
+    }
+  ],
+  "secondary_predictions": [
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "RB Leipzig",
+      "certainty": "yellow",
       "certainty_label": "🟡 ALTERNATIVA / PLAN B",
-      "gold_buy": 600,
-      "gold_sell": 1750,
-      "silver_buy": 300,
-      "silver_sell": 1400,
-      "breakeven_gold": 632,
-      "roi_gold_pct": 177,
-      "strategy": "Alternativa de liga secundaria al choque de Eredivisie. Los jugadores de plata portugueses de estos clubes suben con fuerza si entra como requisito de liga."
+      "gold_buy": 650,
+      "gold_sell": 2000,
+      "silver_buy": 350,
+      "silver_sell": 1300,
+      "breakeven_gold": 685,
+      "roi_gold_pct": 192,
+      "strategy": "Excelente cobertura si EA decide rotar la Premier League o LaLiga para incluir un duelo de alta tabla alemana."
+    },
+    {
+      "league": "Ligue 1 McDonald's",
+      "home": "Olympique de Marseille",
+      "away": "AS Monaco",
+      "certainty": "yellow",
+      "certainty_label": "🟡 ALTERNATIVA / PLAN B",
+      "gold_buy": 650,
+      "gold_sell": 1950,
+      "silver_buy": 350,
+      "silver_sell": 1250,
+      "breakeven_gold": 685,
+      "roi_gold_pct": 185,
+      "strategy": "Duelo directo por puestos de Champions League en Francia que suele entrar cuando EA evita derbis evidentes en otras ligas principales."
     }
   ]
 }
