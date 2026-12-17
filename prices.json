@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T23:53:16.288Z",
+  "updated_at": "2026-12-17T21:55:24.867Z",
   "active_promo": "Winter Wildcards",
-  "daily_trend_summary": "Pánico inicial por nuevo SBC de sobre garantizado de campaña a las 19:00 CET, generando un 'supply dip' ideal para recomprar cartas meta y Héroes/Iconos previo al fin de semana de Champions.",
+  "daily_trend_summary": "Pánico inicial y rotación masiva de liquidez a las 19:00 CET tras el lanzamiento de los nuevos Winter Wildcards en FC 27; los Iconos y Héroes meta rebotan con fuerza ante la demanda competitiva para Weekend League.",
   "source": "FUTBIN & FUT.GG Daily Meta Scout — FC 27 Market",
   "items": [
     {
@@ -13,57 +13,9 @@
       "version": "Winter Wildcards",
       "certainty": "green",
       "certainty_label": "🟢 HYPO / PROMO ACTIVA",
-      "current_price": 1450000,
-      "buy_support": 1320000,
-      "sell_target": 1620000,
-      "best_buy_days": [
-        2,
-        3
-      ],
-      "best_sell_days": [
-        4,
-        5
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=Jude+Bellingham",
-      "futgg_url": "https://www.fut.gg/27/players/?search=Jude+Bellingham",
-      "strategy_note": "Cartón con PlayStyle+ Anticipación y pase largo. Tuvo caída por apertura masiva de sobres a las 19:00, objetivo claro de rebote nocturno para WL."
-    },
-    {
-      "id": "vinicius-jr-ww",
-      "name": "Vinícius Jr.",
-      "rating": 91,
-      "position": "ST",
-      "category": "promo",
-      "version": "Winter Wildcards",
-      "certainty": "green",
-      "certainty_label": "🟢 HYPO / PROMO ACTIVA",
-      "current_price": 2180000,
-      "buy_support": 1980000,
-      "sell_target": 2450000,
-      "best_buy_days": [
-        2,
-        3
-      ],
-      "best_sell_days": [
-        4,
-        5
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=Vinicius+Jr",
-      "futgg_url": "https://www.fut.gg/27/players/?search=Vinicius+Jr",
-      "strategy_note": "Cambio de posición a ST puro con 5/5 en filigranas. La carta más buscada de la promo; fluctuación alta por subcotizaciones de pánico."
-    },
-    {
-      "id": "theo-hernandez-ww",
-      "name": "Theo Hernández",
-      "rating": 88,
-      "position": "CB",
-      "category": "promo",
-      "version": "Winter Wildcards",
-      "certainty": "blue",
-      "certainty_label": "🔵 META CONSISTENTE",
-      "current_price": 620000,
-      "buy_support": 565000,
-      "sell_target": 695000,
+      "current_price": 1280000,
+      "buy_support": 1160000,
+      "sell_target": 1440000,
       "best_buy_days": [
         3,
         4
@@ -72,9 +24,57 @@
         5,
         6
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=Theo+Hernandez",
-      "futgg_url": "https://www.fut.gg/27/players/?search=Theo+Hernandez",
-      "strategy_note": "Posición de DFC con 94 de ritmo. Absorbe links con franceses e Serie A; entrada segura durante rondas de relámpago."
+      "futbin_url": "https://www.futbin.com/27/players?search=bellingham",
+      "futgg_url": "https://www.fut.gg/27/players/?search=bellingham",
+      "strategy_note": "Carta insignia del release de hoy con doble PlayStyle+ defensivo y ofensivo. Sniping masivo durante la primera oleada de sobres de relámpago; rebote garantizado para la jornada de Champions."
+    },
+    {
+      "id": "theo-hernandez-ww",
+      "name": "Theo Hernández",
+      "rating": 89,
+      "position": "CB",
+      "category": "promo",
+      "version": "Winter Wildcards",
+      "certainty": "green",
+      "certainty_label": "🟢 HYPO / PROMO ACTIVA",
+      "current_price": 685000,
+      "buy_support": 620000,
+      "sell_target": 770000,
+      "best_buy_days": [
+        3,
+        4
+      ],
+      "best_sell_days": [
+        5,
+        6
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=theo+hernandez",
+      "futgg_url": "https://www.fut.gg/27/players/?search=theo+hernandez",
+      "strategy_note": "Cambio de posición a DFC con 94 de aceleración que revoluciona el meta defensivo de FC 27. Esperar suelo de pánico post-recompensas nocturnas para vender en el pico del sábado."
+    },
+    {
+      "id": "cole-palmer-ww",
+      "name": "Cole Palmer",
+      "rating": 88,
+      "position": "RW",
+      "category": "promo",
+      "version": "Winter Wildcards",
+      "certainty": "blue",
+      "certainty_label": "🔵 VOLUMEN ALTO",
+      "current_price": 480000,
+      "buy_support": 435000,
+      "sell_target": 545000,
+      "best_buy_days": [
+        4,
+        0
+      ],
+      "best_sell_days": [
+        5,
+        6
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=cole+palmer",
+      "futgg_url": "https://www.fut.gg/27/players/?search=cole+palmer",
+      "strategy_note": "5 estrellas de filigranas y PlayStyle+ Finesse Shot en FC 27. La alta apertura de packs a las 19:00 está generando sobreoferta temporal ideal para entradas escalonadas."
     },
     {
       "id": "yaya-toure-icon",
@@ -82,47 +82,47 @@
       "rating": 88,
       "position": "CM",
       "category": "hero",
-      "version": "Base Icon",
+      "version": "FUT Icon",
       "certainty": "green",
-      "certainty_label": "🟢 META ABSOLUTO FC 27",
-      "current_price": 1120000,
-      "buy_support": 1020000,
-      "sell_target": 1260000,
+      "certainty_label": "🟢 META SEGURO",
+      "current_price": 1420000,
+      "buy_support": 1290000,
+      "sell_target": 1590000,
       "best_buy_days": [
-        2,
-        3
+        0,
+        1
       ],
       "best_sell_days": [
         4,
         5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=Yaya+Toure",
-      "futgg_url": "https://www.fut.gg/27/players/?search=Yaya+Toure",
-      "strategy_note": "Su reciente estatus de Icono oficial en FC 27 le otorga química perfecta en cualquier híbrido. Rebote garantizado los jueves tras recompensas."
+      "futbin_url": "https://www.futbin.com/27/players?search=yaya+toure",
+      "futgg_url": "https://www.fut.gg/27/players/?search=yaya+toure",
+      "strategy_note": "Su transición oficial a Icono en FC 27 le otorga química perfecta con cualquier liga. Sufrió un ligero dip reactivo por los CMs de la promo, configurando un rebote técnico seguro."
     },
     {
-      "id": "david-ginola-hero",
-      "name": "David Ginola",
-      "rating": 89,
-      "position": "LM",
+      "id": "lucio-icon",
+      "name": "Lúcio",
+      "rating": 88,
+      "position": "CB",
       "category": "hero",
-      "version": "FUT Hero",
+      "version": "FUT Icon",
       "certainty": "green",
-      "certainty_label": "🟢 HYPO / VOLATILIDAD ALTA",
-      "current_price": 1890000,
-      "buy_support": 1720000,
-      "sell_target": 2120000,
+      "certainty_label": "🟢 META SEGURO",
+      "current_price": 980000,
+      "buy_support": 890000,
+      "sell_target": 1110000,
       "best_buy_days": [
-        2,
-        3
+        1,
+        2
       ],
       "best_sell_days": [
-        5,
-        6
+        4,
+        5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=David+Ginola",
-      "futgg_url": "https://www.fut.gg/27/players/?search=David+Ginola",
-      "strategy_note": "La carta 'premium flipper' por excelencia de FC 27. Baja drásticamente durante el contenido de las 19:00 y sube 150k-250k de madrugada."
+      "futbin_url": "https://www.futbin.com/27/players?search=lucio",
+      "futgg_url": "https://www.fut.gg/27/players/?search=lucio",
+      "strategy_note": "Defensor top tier ascendido a Icono Base oficial en FC 27 con PlayStyle+ Anticipate. Inversión ultra sólida; los equipos de élite lo recompran religiosamente los jueves y viernes noche."
     },
     {
       "id": "eden-hazard-hero",
@@ -132,10 +132,10 @@
       "category": "hero",
       "version": "FUT Hero",
       "certainty": "yellow",
-      "certainty_label": "🟡 FLUCTUACIÓN MEDIA",
-      "current_price": 745000,
-      "buy_support": 680000,
-      "sell_target": 835000,
+      "certainty_label": "🟡 VOLÁTIL / FLIP RÁPIDO",
+      "current_price": 520000,
+      "buy_support": 470000,
+      "sell_target": 585000,
       "best_buy_days": [
         3,
         4
@@ -144,9 +144,9 @@
         5,
         6
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=Eden+Hazard",
-      "futgg_url": "https://www.fut.gg/27/players/?search=Eden+Hazard",
-      "strategy_note": "Favorito de la comunidad por PlayStyle+ Paso Rápido y regate top tier. Alta rotación en snipe y venta rápida en el pico del viernes."
+      "futbin_url": "https://www.futbin.com/27/players?search=eden+hazard",
+      "futgg_url": "https://www.fut.gg/27/players/?search=eden+hazard",
+      "strategy_note": "Héroe de Premier League con altísima agilidad en el motor de FC 27. Excelente spread para flipeo nocturno aprovechando las fluctuaciones de compra impulsiva tras las 19:00."
     },
     {
       "id": "mbappe-91",
