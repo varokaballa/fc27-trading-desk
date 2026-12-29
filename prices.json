@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-27T21:58:15.200Z",
-  "active_promo": "Ultimate Scream, Héroes & Iconos FC 27",
-  "daily_trend_summary": "Fuerte inyección de cartas Ultimate Scream con mejoras dinámicas y gran demanda de Héroes e Iconos meta de FC 27 con química total para híbridos competitivos.",
+  "updated_at": "2026-12-29T01:36:05.276Z",
+  "active_promo": "Winter Wildcards Team 2",
+  "daily_trend_summary": "Pánico de liquidez post-contenido de las 19:00 CET por la salida de mejoras repetibles de icono y sobres relámpago; rebote técnico proyectado en cartas meta 'out of packs' e Iconos/Héroes clave.",
   "source": "FUTBIN & FUT.GG Daily Meta Scout — FC 27 Market",
   "items": [
     {
-      "id": "toure-88-icon",
+      "id": "yaya-toure-icon-88",
       "name": "Yaya Touré",
       "rating": 88,
       "position": "CM",
       "category": "hero",
-      "version": "FUT Icon",
+      "version": "Base Icon",
       "certainty": "green",
-      "certainty_label": "🟢 ICONO META TOP",
-      "current_price": 780000,
-      "buy_support": 715000,
-      "sell_target": 860000,
+      "certainty_label": "🟢 META ABSOLUTO / ICON TIER 1",
+      "current_price": 1450000,
+      "buy_support": 1320000,
+      "sell_target": 1620000,
       "best_buy_days": [
         1,
         2
@@ -24,49 +24,49 @@
         4,
         5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=toure",
-      "futgg_url": "https://www.fut.gg/27/players/?search=toure",
-      "strategy_note": "Ascendido a ICONO oficial en FC 27. Otorga +1 de química a todas las ligas del juego y despliegue físico colosal. Fuerte demanda semanal para Champions."
+      "futbin_url": "https://www.futbin.com/27/players?search=yaya+toure",
+      "futgg_url": "https://www.fut.gg/27/players/?search=yaya+toure",
+      "strategy_note": "Consolidado como Icono oficial en FC 27. Absorbe el pánico de mercado de las 19:00 CET y ofrece links híbridos universales ideales para torneos de fin de año."
     },
     {
-      "id": "ginola-89-hero",
+      "id": "david-ginola-hero-89",
       "name": "David Ginola",
       "rating": 89,
       "position": "LM",
       "category": "hero",
       "version": "FUT Hero",
       "certainty": "green",
-      "certainty_label": "🟢 HÉROE META TOP",
-      "current_price": 1450000,
-      "buy_support": 1350000,
-      "sell_target": 1580000,
+      "certainty_label": "🟢 ALTA DEMANDA / REBOTE SEGURO",
+      "current_price": 1280000,
+      "buy_support": 1160000,
+      "sell_target": 1440000,
       "best_buy_days": [
-        1,
-        2
+        2,
+        3
       ],
       "best_sell_days": [
-        4,
-        5
+        5,
+        6
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=ginola",
       "futgg_url": "https://www.fut.gg/27/players/?search=ginola",
-      "strategy_note": "5★ Skills / 5★ Pierna Mala y tipo de cuerpo único en FC 27. Carta insignia de torneos competitivos con margen de fluctuación de 100k-150k entre lunes y jueves."
+      "strategy_note": "5 estrellas de pierna mala y filigranas indispensables en FC 27. El pánico de SBC de hoy deja un suelo temporal óptimo para flipeo antes del fin de semana de Champions."
     },
     {
-      "id": "hazard-88-hero",
+      "id": "eden-hazard-hero-88",
       "name": "Eden Hazard",
       "rating": 88,
       "position": "LW",
       "category": "hero",
       "version": "FUT Hero",
-      "certainty": "green",
-      "certainty_label": "🟢 HÉROE META TOP",
-      "current_price": 540000,
-      "buy_support": 490000,
-      "sell_target": 595000,
+      "certainty": "blue",
+      "certainty_label": "🔵 VOLATILIDAD ALTA / FLIP RÁPIDO",
+      "current_price": 620000,
+      "buy_support": 565000,
+      "sell_target": 695000,
       "best_buy_days": [
-        1,
-        2
+        2,
+        3
       ],
       "best_sell_days": [
         4,
@@ -74,20 +74,20 @@
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=hazard",
       "futgg_url": "https://www.fut.gg/27/players/?search=hazard",
-      "strategy_note": "Gran fichaje Héroe de FC 27. Regate electrizante, 5★ de filigranas y enlace verde directo con jugadores de la Premier League y Bélgica."
+      "strategy_note": "Héroe top tier en FC 27 con aceleración explosiva y Trickster PlayStyle. Fluctuación constante de 50k-80k por sniping en horas post-contenido."
     },
     {
-      "id": "ramires-86-hero",
-      "name": "Ramires",
-      "rating": 86,
-      "position": "CDM",
+      "id": "lucio-icon-88",
+      "name": "Lúcio",
+      "rating": 88,
+      "position": "CB",
       "category": "hero",
-      "version": "FUT Hero",
+      "version": "Base Icon",
       "certainty": "green",
-      "certainty_label": "🟢 HÉROE META TOP",
-      "current_price": 490000,
-      "buy_support": 445000,
-      "sell_target": 540000,
+      "certainty_label": "🟢 DEFENSA DEFINITIVA / META HOLD",
+      "current_price": 1150000,
+      "buy_support": 1040000,
+      "sell_target": 1290000,
       "best_buy_days": [
         1,
         2
@@ -96,57 +96,57 @@
         4,
         5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=ramires",
-      "futgg_url": "https://www.fut.gg/27/players/?search=ramires",
-      "strategy_note": "El mediocentro defensivo con mayor índice de recuperación en FC 27. Máxima liquidez y absorción instantánea en subastas nocturnas."
+      "futbin_url": "https://www.futbin.com/27/players?search=lucio",
+      "futgg_url": "https://www.fut.gg/27/players/?search=lucio",
+      "strategy_note": "Su transición a Icono en FC 27 elevó drásticamente su versatilidad química. Central dominante que resiste caídas masivas y rebota con fuerza los jueves de recompensas."
     },
     {
-      "id": "scream-valverde-89",
-      "name": "F. Valverde (Scream)",
-      "rating": 89,
-      "position": "RW",
+      "id": "kylian-mbappe-winter-wildcards-93",
+      "name": "Kylian Mbappé",
+      "rating": 93,
+      "position": "ST",
       "category": "promo",
-      "version": "Ultimate Scream",
-      "certainty": "blue",
-      "certainty_label": "🔵 PROMO FC 27",
-      "current_price": 520000,
-      "buy_support": 475000,
-      "sell_target": 580000,
+      "version": "Winter Wildcards",
+      "certainty": "green",
+      "certainty_label": "🟢 PROMO CAROUSEL / HYPO EXTREMO",
+      "current_price": 4200000,
+      "buy_support": 3850000,
+      "sell_target": 4650000,
       "best_buy_days": [
         2,
         3
       ],
       "best_sell_days": [
-        4,
-        5
+        5,
+        6
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=valverde",
-      "futgg_url": "https://www.fut.gg/27/players/?search=valverde",
-      "strategy_note": "Cambio de posición a banda con PlayStyle+ de velocidad en FC 27. Capturar sell-off de rondas de sobres a las 19:30 y vender en el rebote nocturno."
+      "futbin_url": "https://www.futbin.com/27/players?search=mbappe",
+      "futgg_url": "https://www.fut.gg/27/players/?search=mbappe",
+      "strategy_note": "La carta estrella de Winter Wildcards en FC 27. Genera el mayor volumen diario; comprar en pánico de sobres relámpago nocturnos y vender el viernes tarde."
     },
     {
-      "id": "scream-kounde-87",
-      "name": "J. Koundé (Scream)",
-      "rating": 87,
-      "position": "RB",
+      "id": "jude-bellingham-winter-wildcards-91",
+      "name": "Jude Bellingham",
+      "rating": 91,
+      "position": "CAM",
       "category": "promo",
-      "version": "Ultimate Scream",
-      "certainty": "blue",
-      "certainty_label": "🔵 PROMO FC 27",
-      "current_price": 380000,
-      "buy_support": 345000,
-      "sell_target": 425000,
+      "version": "Winter Wildcards",
+      "certainty": "yellow",
+      "certainty_label": "🟡 PROMO ACTIVA / RIESGO CONTROLADO",
+      "current_price": 1850000,
+      "buy_support": 1680000,
+      "sell_target": 2080000,
       "best_buy_days": [
         2,
-        3
+        4
       ],
       "best_sell_days": [
-        4,
-        5
+        5,
+        6
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=kounde",
-      "futgg_url": "https://www.fut.gg/27/players/?search=kounde",
-      "strategy_note": "Lateral derecho defensivo de rango 1 en Champions FC 27. Cobertura perfecta y link verde con Real Madrid/Francia."
+      "futbin_url": "https://www.futbin.com/27/players?search=bellingham",
+      "futgg_url": "https://www.fut.gg/27/players/?search=bellingham",
+      "strategy_note": "Versión Winter Wildcards reconvertida a CAM con PlayStyle+ ofensivo de pase. Gran volatilidad por sobreoferta temporal de sobres de 19:00 CET."
     },
     {
       "id": "mbappe-91",
