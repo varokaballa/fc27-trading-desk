@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29T01:36:05.276Z",
-  "active_promo": "Winter Wildcards Team 2",
-  "daily_trend_summary": "Pánico de liquidez post-contenido de las 19:00 CET por la salida de mejoras repetibles de icono y sobres relámpago; rebote técnico proyectado en cartas meta 'out of packs' e Iconos/Héroes clave.",
+  "updated_at": "2026-12-29T23:15:37.674Z",
+  "active_promo": "Winter Wildcards",
+  "daily_trend_summary": "Tras el contenido diario de las 19:00 CET con nuevos SBCs de mejoras de posición y Player Picks de Icono, el mercado de cartas élite y Winter Wildcards muestra un fuerte rebote técnico tras el pánico inicial de apertura de sobres.",
   "source": "FUTBIN & FUT.GG Daily Meta Scout — FC 27 Market",
   "items": [
     {
-      "id": "yaya-toure-icon-88",
+      "id": "yaya-toure-base-icon",
       "name": "Yaya Touré",
       "rating": 88,
       "position": "CM",
       "category": "hero",
-      "version": "Base Icon",
+      "version": "FUT Icon",
       "certainty": "green",
-      "certainty_label": "🟢 META ABSOLUTO / ICON TIER 1",
-      "current_price": 1450000,
-      "buy_support": 1320000,
-      "sell_target": 1620000,
+      "certainty_label": "🟢 TOP META / REBOTE SEGURO",
+      "current_price": 1420000,
+      "buy_support": 1290000,
+      "sell_target": 1590000,
       "best_buy_days": [
         1,
         2
@@ -26,44 +26,20 @@
       ],
       "futbin_url": "https://www.futbin.com/27/players?search=yaya+toure",
       "futgg_url": "https://www.fut.gg/27/players/?search=yaya+toure",
-      "strategy_note": "Consolidado como Icono oficial en FC 27. Absorbe el pánico de mercado de las 19:00 CET y ofrece links híbridos universales ideales para torneos de fin de año."
+      "strategy_note": "Su ascenso a Icono oficial en FC 27 le otorga química perfecta multi-liga. Su precio se corrigió con la salida del Upgrade SBC de hoy; comprar en snipes nocturnos por debajo de 1.3M para revender previo a Weekend League."
     },
     {
-      "id": "david-ginola-hero-89",
-      "name": "David Ginola",
-      "rating": 89,
-      "position": "LM",
-      "category": "hero",
-      "version": "FUT Hero",
-      "certainty": "green",
-      "certainty_label": "🟢 ALTA DEMANDA / REBOTE SEGURO",
-      "current_price": 1280000,
-      "buy_support": 1160000,
-      "sell_target": 1440000,
-      "best_buy_days": [
-        2,
-        3
-      ],
-      "best_sell_days": [
-        5,
-        6
-      ],
-      "futbin_url": "https://www.futbin.com/27/players?search=ginola",
-      "futgg_url": "https://www.fut.gg/27/players/?search=ginola",
-      "strategy_note": "5 estrellas de pierna mala y filigranas indispensables en FC 27. El pánico de SBC de hoy deja un suelo temporal óptimo para flipeo antes del fin de semana de Champions."
-    },
-    {
-      "id": "eden-hazard-hero-88",
-      "name": "Eden Hazard",
+      "id": "lucio-base-icon",
+      "name": "Lúcio",
       "rating": 88,
-      "position": "LW",
+      "position": "CB",
       "category": "hero",
-      "version": "FUT Hero",
-      "certainty": "blue",
-      "certainty_label": "🔵 VOLATILIDAD ALTA / FLIP RÁPIDO",
-      "current_price": 620000,
-      "buy_support": 565000,
-      "sell_target": 695000,
+      "version": "FUT Icon",
+      "certainty": "green",
+      "certainty_label": "🟢 PILAR DEFENSIVO",
+      "current_price": 1180000,
+      "buy_support": 1070000,
+      "sell_target": 1320000,
       "best_buy_days": [
         2,
         3
@@ -72,22 +48,22 @@
         4,
         5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=hazard",
-      "futgg_url": "https://www.fut.gg/27/players/?search=hazard",
-      "strategy_note": "Héroe top tier en FC 27 con aceleración explosiva y Trickster PlayStyle. Fluctuación constante de 50k-80k por sniping en horas post-contenido."
+      "futbin_url": "https://www.futbin.com/27/players?search=lucio",
+      "futgg_url": "https://www.fut.gg/27/players/?search=lucio",
+      "strategy_note": "Consolidado como el Icono defensivo titular por excelencia de FC 27 con PlayStyle+ Anticipación. Pánico de venta a las 19:00 absorbido rápidamente; alta demanda acumulada para el fin de semana competitivo."
     },
     {
-      "id": "lucio-icon-88",
-      "name": "Lúcio",
-      "rating": 88,
-      "position": "CB",
+      "id": "david-ginola-hero",
+      "name": "David Ginola",
+      "rating": 89,
+      "position": "LM",
       "category": "hero",
-      "version": "Base Icon",
-      "certainty": "green",
-      "certainty_label": "🟢 DEFENSA DEFINITIVA / META HOLD",
-      "current_price": 1150000,
-      "buy_support": 1040000,
-      "sell_target": 1290000,
+      "version": "FUT Hero",
+      "certainty": "blue",
+      "certainty_label": "🔵 META PREMIUM / VOLATILIDAD",
+      "current_price": 1650000,
+      "buy_support": 1500000,
+      "sell_target": 1840000,
       "best_buy_days": [
         1,
         2
@@ -96,22 +72,46 @@
         4,
         5
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=lucio",
-      "futgg_url": "https://www.fut.gg/27/players/?search=lucio",
-      "strategy_note": "Su transición a Icono en FC 27 elevó drásticamente su versatilidad química. Central dominante que resiste caídas masivas y rebota con fuerza los jueves de recompensas."
+      "futbin_url": "https://www.futbin.com/27/players?search=david+ginola",
+      "futgg_url": "https://www.fut.gg/27/players/?search=david+ginola",
+      "strategy_note": "5 estrellas de pierna mala y filigranas irremplazables en el meta de FC 27. El flujo de monedas generado por las recompensas recientes mantiene su suelo firme en 1.5M."
     },
     {
-      "id": "kylian-mbappe-winter-wildcards-93",
-      "name": "Kylian Mbappé",
-      "rating": 93,
-      "position": "ST",
+      "id": "eden-hazard-hero",
+      "name": "Eden Hazard",
+      "rating": 88,
+      "position": "LW",
+      "category": "hero",
+      "version": "FUT Hero",
+      "certainty": "yellow",
+      "certainty_label": "🟡 ALTA ROTACIÓN / FLIPPING",
+      "current_price": 760000,
+      "buy_support": 690000,
+      "sell_target": 850000,
+      "best_buy_days": [
+        2,
+        3
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=eden+hazard",
+      "futgg_url": "https://www.fut.gg/27/players/?search=eden+hazard",
+      "strategy_note": "Excelente alternativa en la banda con química de Premier League y LaLiga. Ideal para flipping rápido en fluctuaciones de 60-70k durante la tarde-noche europea."
+    },
+    {
+      "id": "jude-bellingham-winter-wildcards",
+      "name": "Jude Bellingham",
+      "rating": 91,
+      "position": "CAM",
       "category": "promo",
       "version": "Winter Wildcards",
       "certainty": "green",
-      "certainty_label": "🟢 PROMO CAROUSEL / HYPO EXTREMO",
-      "current_price": 4200000,
-      "buy_support": 3850000,
-      "sell_target": 4650000,
+      "certainty_label": "🟢 HYPO / PROMO ACTIVA",
+      "current_price": 890000,
+      "buy_support": 810000,
+      "sell_target": 995000,
       "best_buy_days": [
         2,
         3
@@ -120,33 +120,33 @@
         5,
         6
       ],
-      "futbin_url": "https://www.futbin.com/27/players?search=mbappe",
-      "futgg_url": "https://www.fut.gg/27/players/?search=mbappe",
-      "strategy_note": "La carta estrella de Winter Wildcards en FC 27. Genera el mayor volumen diario; comprar en pánico de sobres relámpago nocturnos y vender el viernes tarde."
-    },
-    {
-      "id": "jude-bellingham-winter-wildcards-91",
-      "name": "Jude Bellingham",
-      "rating": 91,
-      "position": "CAM",
-      "category": "promo",
-      "version": "Winter Wildcards",
-      "certainty": "yellow",
-      "certainty_label": "🟡 PROMO ACTIVA / RIESGO CONTROLADO",
-      "current_price": 1850000,
-      "buy_support": 1680000,
-      "sell_target": 2080000,
-      "best_buy_days": [
-        2,
-        4
-      ],
-      "best_sell_days": [
-        5,
-        6
-      ],
       "futbin_url": "https://www.futbin.com/27/players?search=bellingham",
       "futgg_url": "https://www.fut.gg/27/players/?search=bellingham",
-      "strategy_note": "Versión Winter Wildcards reconvertida a CAM con PlayStyle+ ofensivo de pase. Gran volatilidad por sobreoferta temporal de sobres de 19:00 CET."
+      "strategy_note": "Carta estrella de la promo Winter Wildcards de FC 27 reconvertida a CAM puro con boost drástico en definición. Tras salir de sobres en masa a las 19:00, tocará su mínimo semanal en las próximas horas antes de un rebote superior al 12%."
+    },
+    {
+      "id": "theo-hernandez-winter-wildcards",
+      "name": "Theo Hernández",
+      "rating": 88,
+      "position": "LB",
+      "category": "promo",
+      "version": "Winter Wildcards",
+      "certainty": "blue",
+      "certainty_label": "🔵 TENDENCIA / LATERAL META",
+      "current_price": 540000,
+      "buy_support": 495000,
+      "sell_target": 610000,
+      "best_buy_days": [
+        2,
+        3
+      ],
+      "best_sell_days": [
+        4,
+        5
+      ],
+      "futbin_url": "https://www.futbin.com/27/players?search=theo+hernandez",
+      "futgg_url": "https://www.fut.gg/27/players/?search=theo+hernandez",
+      "strategy_note": "El lateral izquierdo más rápido y dominante físicamente de FC 27. El nuevo PlayStyle+ Paso Rápido introducido en esta promo lo convierte en compra mandatoria para equipos de élite."
     },
     {
       "id": "mbappe-91",
