@@ -1,41 +1,27 @@
 {
-  "week": "2026-W50",
-  "generatedAt": "2026-12-08T12:08:37.920Z",
+  "week": "2026-W53",
+  "generatedAt": "2026-12-29T08:41:10.090Z",
   "is_international_break": false,
-  "international_break_notice": "Semana regular de clubes previa al parón navideño. La ventana internacional FIFA concluyó a mediados de noviembre, por lo que el SBC se centrará en choques clave de ligas domésticas europeas.",
+  "international_break_notice": "Semana regular de clubes durante el periodo navideño y festivo de Año Nuevo. Sin ventana de selecciones FIFA activa.",
   "predictions": [
     {
-      "league": "Serie A Enilive",
-      "home": "Juventus",
-      "away": "AS Roma",
+      "league": "Scottish Premiership",
+      "home": "Rangers",
+      "away": "Celtic",
       "certainty": "green",
       "certainty_label": "🟢 CLÁSICO FIJO",
       "gold_buy": 650,
       "gold_sell": 2400,
-      "silver_buy": 400,
-      "silver_sell": 1600,
+      "silver_buy": 450,
+      "silver_sell": 1800,
       "breakeven_gold": 685,
-      "roi_gold_pct": 250,
-      "strategy": "Comprar jugadores oro comunes italianos y de ambos clubes a descarte (650 monedas). Cobertura ideal con laterales y extremos."
+      "roi_gold_pct": 251,
+      "strategy": "Invertir en jugadores oro y plata raros escoceses de ambos clubes a precio descarte (650 / 450). El Old Firm de Año Nuevo es una de las opciones más recurrentes de EA por baja oferta natural."
     },
     {
       "league": "Premier League",
-      "home": "Manchester City",
+      "home": "Arsenal",
       "away": "Chelsea",
-      "certainty": "blue",
-      "certainty_label": "🔵 MUY PROBABLE",
-      "gold_buy": 650,
-      "gold_sell": 2200,
-      "silver_buy": 450,
-      "silver_sell": 1500,
-      "breakeven_gold": 685,
-      "roi_gold_pct": 221,
-      "strategy": "Invertir en oros comunes de nacionalidades populares (Inglaterra, España, Portugal) dentro de la Premier League a precio de descarte para evitar riesgo."
-    },
-    {
-      "league": "LALIGA EA SPORTS",
-      "home": "Atlético de Madrid",
-      "away": "Sevilla FC",
       "certainty": "blue",
       "certainty_label": "🔵 MUY PROBABLE",
       "gold_buy": 650,
@@ -44,51 +30,65 @@
       "silver_sell": 1400,
       "breakeven_gold": 685,
       "roi_gold_pct": 207,
-      "strategy": "Comprar cartas oro comunes de Sevilla y Atlético a 650 monedas. Priorizar defensas centrales y mediocentros españoles."
+      "strategy": "Comprar cartas de oro común y no raros de nacionalidad inglesa de ambos clubes a precio mínimo. Vender en el pico inicial de hype el jueves a las 19:30 CET."
     },
     {
-      "league": "Liga Portugal Betclic",
-      "home": "Sporting CP",
-      "away": "SL Benfica",
+      "league": "Serie A",
+      "home": "Juventus",
+      "away": "AC Milan",
+      "certainty": "blue",
+      "certainty_label": "🔵 MUY PROBABLE",
+      "gold_buy": 650,
+      "gold_sell": 1900,
+      "silver_buy": 350,
+      "silver_sell": 1200,
+      "breakeven_gold": 685,
+      "roi_gold_pct": 178,
+      "strategy": "Acumular defensores y centrocampistas italianos de Juventus y Milan a 650 monedas. Riesgo nulo con salida segura por descarte."
+    },
+    {
+      "league": "LaLiga EA SPORTS",
+      "home": "Sevilla FC",
+      "away": "Real Betis",
       "certainty": "yellow",
       "certainty_label": "🟡 ESPECULATIVO",
       "gold_buy": 650,
-      "gold_sell": 2600,
-      "silver_buy": 350,
-      "silver_sell": 1900,
+      "gold_sell": 2000,
+      "silver_buy": 400,
+      "silver_sell": 1350,
       "breakeven_gold": 685,
-      "roi_gold_pct": 280,
-      "strategy": "Slot clásico de liga secundaria/derbi caliente (Dérbi de Lisboa). Acumular platas y oros portugueses de ambos equipos a precio mínimo."
+      "roi_gold_pct": 192,
+      "strategy": "El Gran Derbi suele requerir al menos 2 jugadores de la misma liga y club. Monopolizar laterales españoles de ambos conjuntos en puja mínima."
     }
   ],
   "secondary_predictions": [
     {
-      "league": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "RB Leipzig",
+      "league": "Liga Portugal",
+      "home": "Sporting CP",
+      "away": "FC Porto",
       "certainty": "yellow",
       "certainty_label": "🟡 ALTERNATIVA / PLAN B",
       "gold_buy": 650,
-      "gold_sell": 2000,
+      "gold_sell": 2200,
       "silver_buy": 350,
-      "silver_sell": 1300,
+      "silver_sell": 1500,
       "breakeven_gold": 685,
-      "roi_gold_pct": 192,
-      "strategy": "Excelente cobertura si EA decide rotar la Premier League o LaLiga para incluir un duelo de alta tabla alemana."
+      "roi_gold_pct": 222,
+      "strategy": "Excelente cobertura si EA decide no repetir dos derbis británicos. Comprar jugadores portugueses de la Liga Portugal a 650 o platas únicos a 350-400."
     },
     {
       "league": "Ligue 1 McDonald's",
       "home": "Olympique de Marseille",
-      "away": "AS Monaco",
+      "away": "Olympique Lyonnais",
       "certainty": "yellow",
       "certainty_label": "🟡 ALTERNATIVA / PLAN B",
       "gold_buy": 650,
-      "gold_sell": 1950,
+      "gold_sell": 1850,
       "silver_buy": 350,
       "silver_sell": 1250,
       "breakeven_gold": 685,
-      "roi_gold_pct": 185,
-      "strategy": "Duelo directo por puestos de Champions League en Francia que suele entrar cuando EA evita derbis evidentes en otras ligas principales."
+      "roi_gold_pct": 170,
+      "strategy": "Choc des Olympiques sirve de alternativa de liga top si EA evita LaLiga o la Serie A. Comprar cartas de oro francesas transferibles al descarte."
     }
   ]
 }
